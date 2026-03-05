@@ -6,10 +6,9 @@ This is a solution to the [Recipe page challenge on Frontend Mentor](https://www
 ### Design
 
 ![image](/design/desktop-design.jpg)
-![image](/design/mobile-design.jpg)
 
 ### Links
 
-- Solution URL: [https://github.com/Polkan37/recipe-page](https://github.com/Polkan37/recipe-page)
-- Live Site URL: [https://github.com/Polkan37/recipe-page](https://polkan37.github.io/recipe-page/)
+- Solution URL: [https://github.com/Polkan37/recipe-page]
+- Live Site URL: [https://polkan37.github.io/recipe-page/]
 
