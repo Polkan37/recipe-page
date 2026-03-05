@@ -1,0 +1,212 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400..700&family=Young+Serif&display=swap');
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+*:not(dialog) {
+    margin: 0;
+}
+
+body {
+    font-size: 16px;
+    line-height: 1.2;
+    -webkit-font-smoothing: antialiased;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+    font: inherit;
+}
+
+/* variables */
+:root {
+    --font-basic: "Outfit", sans-serif;
+    --font-accent: "Young Serif", serif;
+
+    --white: #FFF;
+    --stone-100: hsl(30, 54%, 90%);
+    --stone-150: hsl(30, 18%, 87%);
+    --stone-600: hsl(30, 10%, 34%);
+    --stone-900: hsl(24, 5%, 18%);
+    --brown-800: hsl(14, 45%, 36%);
+    --rose-800: hsl(332, 51%, 32%);
+    --rose-50: hsl(330, 100%, 98%);
+
+    --mobile: 375px;
+    --desktop: 1440px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-basic);
+    background-color: var(--stone-100);
+}
+
+.recipe-container {
+    max-width: 502px;
+    margin: 80px auto;
+}
+.recipe {
+    border-radius: 20px;
+    padding: 24px 24px 0;
+    background-color: var(--white);
+}
+.recipe_image {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 24px;
+}
+.recipe__title {
+    font-family: var(--font-accent);
+    font-size: 28px;
+    font-weight: 400;
+    color: var(--stone-900);
+}
+.recipe__section {
+    padding: 24px 0;
+}
+.recipe__section:not(:last-child) {
+    border-bottom: 1px solid var(--stone-150);
+}
+.recipe__section:first-child {
+    padding-top: 0;
+}
+.recipe__description {
+    font-family: var(--font-basic);
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: 0;
+    color: var(--stone-600);
+    padding-top: 12px;
+    margin-bottom: 16px;
+}
+.recipe__time {
+    background: var(--rose-50);
+    padding: 18px;
+    border-radius: 10px;
+    margin-bottom: 24px;
+}
+.recipe__time .time__title {
+    font-family: var(--font-basic);
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    letter-spacing: 0;
+    color: var(--rose-800);
+    margin-bottom: 8px;
+}
+.recipe__time ul {
+    padding: 0 0 0 18px;
+    margin: 0;
+    list-style-type: disc;
+    font-size: 8px;
+    color: var(--brown-800);
+}
+li {
+    font-size: 11px;
+    padding-left: 8px;
+    margin-top: 8px;
+    color: var(--stone-600);
+}
+.recipe__subtitle {
+    font-family: var(--font-accent);
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--brown-800);
+}
+.recipe__ingredients {
+    padding-left: 24px;
+    margin: 0;
+    list-style: none;
+    color: var(--brown-800);
+}
+.recipe__ingredients li {
+    position: relative;
+    font-size: 11px;
+    padding-left: 8px;
+    margin-top: 8px;
+    color: var(--stone-600);
+}
+.recipe__ingredients li::before {
+    content: "•"; 
+    color: var(--brown-800);
+    position: absolute;
+    left: -18px;
+    width: 3px;
+}
+.recipe__instructions {
+    padding: 0 18px;
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--brown-800);
+}
+.recipe__instructions li {
+    font-size: 11px;
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: 0;
+    padding-left: 8px;
+    color: var(--stone-600);
+}
+.recipe__nutrition {
+    width: 100%;
+    font-family: var(--font-basic);
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.5;
+    letter-spacing: 0;
+    color: var(--stone-600);
+    border-collapse: collapse;
+}
+.recipe__nutrition tr:not(:last-child) {
+    border-bottom: 1px solid var(--stone-150) !important;
+}
+.recipe__nutrition td {
+    line-height: 1.5;
+    padding: 4px 0 4px 20px;
+}
+.recipe__nutrition td.value {
+    font-weight: 900;
+    color: var(--brown-800);
+}
+
+@media (max-width: 474px) {
+    .recipe-container {
+        width: 100%;
+        margin: 0 auto;
+    }
+    .recipe {
+        border-radius: 0;
+        padding: 0;
+    }
+    .recipe_image {
+        border-radius: 0;
+    }
+    .recipe__title, .recipe__content {
+        padding-right: 24px;
+        padding-left: 24px;
+    }
+    .recipe__description {
+        font-size: 12px;
+    }
+    li, .recipe__instructions li, .recipe__ingredients li {
+        font-size: 12px;
+    }
+}
