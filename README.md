@@ -5,11 +5,11 @@ This is a solution to the [Recipe page challenge on Frontend Mentor](https://www
 
 ### Design
 
-![](./design/desktop-design.jpg.jpg)
-![](./design/mobile-design.jpg.jpg)
+![image](./design/desktop-design.jpg.jpg)
+![image](./design/mobile-design.jpg.jpg)
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://github.com/Polkan37/recipe-page)
-- Live Site URL: [Add live site URL here](https://polkan37.github.io/recipe-page/)
+- Solution URL: [!](https://github.com/Polkan37/recipe-page)
+- Live Site URL: [!](https://polkan37.github.io/recipe-page/)
 
